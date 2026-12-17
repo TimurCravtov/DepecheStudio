@@ -336,7 +336,7 @@ export const App: React.FC = () => {
     return (
       <div className="loading-screen">
         <img src="/logo.png" alt="" />
-        <span>DEPECHE STUDIO</span>
+        <span>GHOSTNOTE</span>
       </div>
     );
   }

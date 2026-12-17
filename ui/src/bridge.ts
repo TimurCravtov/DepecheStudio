@@ -278,7 +278,7 @@ const MOCK_PLUGINS: PluginDescriptor[] = [
   {
     id: "org.depeche.kick",
     name: "Analog Kick",
-    vendor: "Depeche Studio",
+    vendor: "Ghostnote",
     version: "0.1.0",
     category: "Instrument",
     format: "builtin",
@@ -295,7 +295,7 @@ const MOCK_PLUGINS: PluginDescriptor[] = [
   {
     id: "org.depeche.snare",
     name: "Studio Snare",
-    vendor: "Depeche Studio",
+    vendor: "Ghostnote",
     version: "0.1.0",
     category: "Instrument",
     format: "builtin",
@@ -312,7 +312,7 @@ const MOCK_PLUGINS: PluginDescriptor[] = [
   {
     id: "org.depeche.hihat",
     name: "Metal Hi-Hat",
-    vendor: "Depeche Studio",
+    vendor: "Ghostnote",
     version: "0.1.0",
     category: "Instrument",
     format: "builtin",
@@ -328,7 +328,7 @@ const MOCK_PLUGINS: PluginDescriptor[] = [
   {
     id: "org.depeche.clap",
     name: "Studio Clap",
-    vendor: "Depeche Studio",
+    vendor: "Ghostnote",
     version: "0.1.0",
     category: "Instrument",
     format: "builtin",
@@ -344,7 +344,7 @@ const MOCK_PLUGINS: PluginDescriptor[] = [
   {
     id: "org.depeche.sub-synth",
     name: "SubSynth",
-    vendor: "Depeche Studio",
+    vendor: "Ghostnote",
     version: "0.1.0",
     category: "Instrument",
     format: "builtin",
@@ -365,7 +365,7 @@ const MOCK_PLUGINS: PluginDescriptor[] = [
   {
     id: "org.depeche.example.fm-bell",
     name: "FM Bell",
-    vendor: "Depeche Examples",
+    vendor: "Ghostnote Examples",
     version: "0.1.0",
     category: "Instrument",
     format: "dspf",
@@ -382,7 +382,7 @@ const MOCK_PLUGINS: PluginDescriptor[] = [
   {
     id: SAMPLER_ID,
     name: "Sampler",
-    vendor: "Depeche",
+    vendor: "Ghostnote",
     version: "0.1.0",
     category: "Instrument",
     format: "builtin",
@@ -400,7 +400,7 @@ const MOCK_PLUGINS: PluginDescriptor[] = [
   {
     id: DEPECHE_EQ_ID,
     name: "Depeche Equalizer",
-    vendor: "Depeche Studio",
+    vendor: "Ghostnote",
     version: "1.0.0",
     category: "Effect",
     format: "builtin",

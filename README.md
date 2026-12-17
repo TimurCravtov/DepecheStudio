@@ -1,4 +1,4 @@
-# Depeche Studio
+# Ghostnote
 
 A cross-platform (Windows, Linux, macOS) digital audio workstation written in Rust, featuring an FL Studio-inspired Channel Rack step sequencer, an interactive Piano Roll, a real-time CPAL audio engine, and **DSPF** — an open-source C-ABI dynamic plugin format.
 
@@ -24,7 +24,7 @@ A cross-platform (Windows, Linux, macOS) digital audio workstation written in Ru
 ## Quick Start
 
 ```bash
-# Run Depeche Studio
+# Run Ghostnote
 cargo run --release
 ```
 
