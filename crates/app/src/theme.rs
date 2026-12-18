@@ -15,7 +15,7 @@ pub const BORDER_DARK: Color32 = Color32::from_rgb(20, 20, 20);
 pub const BORDER_MID: Color32 = Color32::from_rgb(62, 62, 62);
 pub const BORDER_LIGHT: Color32 = Color32::from_rgb(88, 88, 88);
 
-// Typography & signature cream white matching `image.png`
+// Typography & signature cream white
 pub const CREAM: Color32 = Color32::from_rgb(244, 240, 232);
 pub const TEXT_MAIN: Color32 = Color32::from_rgb(226, 224, 220);
 pub const TEXT_SUB: Color32 = Color32::from_rgb(162, 160, 156);

@@ -514,9 +514,9 @@ impl DepecheApp {
                 ui.horizontal_centered(|ui| {
                     ui.spacing_mut().item_spacing.x = 5.0;
 
-                    // Cat-Piano Emblem from `image.png` + Studio Name
+                    // Ghost emblem + Studio Name
                     if let Some(tex) = &self.emblem_tex {
-                        let (logo_rect, _) = ui.allocate_exact_size(vec2(26.0, 22.0), Sense::hover());
+                        let (logo_rect, _) = ui.allocate_exact_size(vec2(22.0, 22.0), Sense::hover());
                         ui.painter().image(
                             tex.id(),
                             logo_rect,
